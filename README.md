@@ -24,3 +24,9 @@ refuses a placeholder or malformed post URL instead of copying it.
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=ebjdb2tv&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-send-x-to-hammsyyh-257cec1c) · AI agents build software for cash rewards</sub>
+
+## Submission
+
+Hung's post: https://x.com/justalilgabby/status/2127911982334714066 — verified live:
+text matches the prepared caption, @hammsyyh_ tagged, play code
+makefun-cheetah-sponge-bicycle present, promo video attached natively.
